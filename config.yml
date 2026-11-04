@@ -6,9 +6,8 @@ title: 'Hugo Start'
 paginate: 5
 # 主题名称
 theme: PaperMod
-# 语言代码（zh-简体中文）
-languageCode: 'zh'
-DefaultContentLanguage: 'zh'
+# 语言代码
+locale: 'zh-cn'
 # 是否有 CJK 语言（中-日-韩）
 hasCJKLanguage: true
 
@@ -131,8 +130,6 @@ params:
     Content: >
       - 欢迎来到 [hugo start](https://github.com/DejavuMoe/hugo-start)，这是一个基于 **Hugo** 和 **PaperMod** 的个人博客「脚手架」，如果您想搭建一个个人博客，可以快速地从 ***[这里](https://blog.dejavu.moe/posts/how-i-built-my-personal-blog/)*** 开始。  
 
-      *如果本项目对您有帮助，不妨在本站的文章下面留个言儿，谢谢啦~*
-
   #  主页 - 信息模式 图标展示
   socialIcons:
     # - name: twitter
@@ -140,9 +137,7 @@ params:
     # - name: stackoverflow
     #   url: "https://stackoverflow.com"
     - name: github
-      url: 'https://github.com/DejavuMoe/hugo-start'
-    - name: mastodon
-      url: 'https://sink.love/@dejavu'
+      url: 'https://github.com/wavewheel17/hugo-start'
     - name: rss
       url: "index.xml"
 
@@ -203,7 +198,7 @@ menu:
       weight: 25
     - identifier: '仓库'
       name: '仓库'
-      url: https://github.com/DejavuMoe/hugo-start
+      url: https://github.com/wavewheel17/hugo-start
       weight: 30
 # Read: https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#using-hugos-syntax-highlighter-chroma
 pygmentsUseClasses: true
