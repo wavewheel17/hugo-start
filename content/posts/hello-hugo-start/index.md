@@ -9,7 +9,7 @@ categories:
 tags:
 - 标签一
 - 标签二
-comments: true
+comments: false
 showtoc: true
 searchHidden: false
 hidemeta: false

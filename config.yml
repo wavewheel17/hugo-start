@@ -45,7 +45,7 @@ params:
   # keywords: [Blog, Portfolio, PaperMod]
 
   # 网站作者
-  author: '博客作者'
+  author: 'wavewheel'
   # 多个作者写法
   # author: ["Me", "You"]
 
@@ -75,7 +75,7 @@ params:
   # 是否禁用首页滚动到顶部
   disableScrollToTop: false
   # 是否启用评论系统
-  comments: true
+  comments: false
   # 是否隐藏 Meta 信息
   hidemeta: false
   # 是否隐藏文章摘要
@@ -128,7 +128,7 @@ params:
     Title: "Hi there \U0001F44B"
     # 下面一行支持 Markdown 写法
     Content: >
-      - 欢迎来到 [hugo start](https://github.com/DejavuMoe/hugo-start)，这是一个基于 **Hugo** 和 **PaperMod** 的个人博客「脚手架」，如果您想搭建一个个人博客，可以快速地从 ***[这里](https://blog.dejavu.moe/posts/how-i-built-my-personal-blog/)*** 开始。  
+      - 欢迎来到 [hugo start](https://github.com/wavewheel17/hugo-start)，这是一个基于 **Hugo** 和 **PaperMod** 的个人博客「脚手架」，如果您想搭建一个个人博客，可以快速地从 ***[这里](https://blog.dejavu.moe/posts/how-i-built-my-personal-blog/)*** 开始。  
 
   #  主页 - 信息模式 图标展示
   socialIcons:
@@ -154,11 +154,11 @@ params:
   cover:
     hidden: false # hide everywhere but not in structured data
     hiddenInList: true # hide on list pages and home
-    hiddenInSingle: true # hide on single page
+    hiddenInSingle: false # hide on single page
 
   # 关联编辑
   editPost:
-    URL: 'https://github.com/DejavuMoe/hugo-start/blob/master/content/'
+    URL: 'https://github.com/wavewheel17/hugo-start/blob/master/content/'
     Text: '查看本文源码' # 编辑文本
     appendFilePath: true # to append file path to Edit link
 
