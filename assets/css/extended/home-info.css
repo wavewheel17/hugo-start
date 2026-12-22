@@ -1,0 +1,9 @@
+/* 首页 Home Info 区域上下间距收紧 */
+.first-entry.home-info {
+  min-height: auto;
+  margin: calc(var(--gap) / 2) 0 var(--gap) 0;
+}
+
+.home-info .entry-content p {
+  margin-block: 0.5em;
+}

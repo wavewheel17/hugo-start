@@ -11,6 +11,10 @@ locale: 'zh-cn'
 # 是否有 CJK 语言（中-日-韩）
 hasCJKLanguage: true
 
+# 分类法（仅保留标签，去掉分类）
+taxonomies:
+  tag: tags
+
 # 是否生成 robots.txt
 enableRobotsTXT: true
 
@@ -60,7 +64,7 @@ params:
   # 是否启用阅读时间展示
   ShowReadingTime: true
   # 是都启用分享按钮
-  ShowShareButtons: true
+  ShowShareButtons: false
   ShowPostNavLinks: true
   # 是否启用面包屑导航
   ShowBreadCrumbs: false
@@ -184,10 +188,6 @@ menu:
       name: "归档"
       url: /archives/
       weight: 2
-    - identifier: '分类'
-      name: '分类'
-      url: /categories/
-      weight: 10
     - identifier: '标签'
       name: '标签'
       url: /tags/
@@ -196,10 +196,6 @@ menu:
       name: '关于'
       url: /about/
       weight: 25
-    - identifier: '仓库'
-      name: '仓库'
-      url: https://github.com/wavewheel17/hugo-start
-      weight: 30
 # Read: https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#using-hugos-syntax-highlighter-chroma
 pygmentsUseClasses: true
 markup:
